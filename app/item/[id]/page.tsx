@@ -49,7 +49,7 @@ export default async function ItemDetailPage({ params }: PageProps) {
         {/* Details section */}
         <div className="flex flex-col gap-6">
           <div>
-            <Badge variant="secondary" className="mb-3">
+            <Badge variant="default" className="mb-3">
               {item.category}
             </Badge>
             <h1 className="text-2xl font-bold tracking-tight sm:text-3xl lg:text-4xl">
