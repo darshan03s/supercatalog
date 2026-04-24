@@ -1,6 +1,8 @@
 import { ItemCard } from '@/components/item-card'
 import type { CatalogItem } from '@/lib/types'
 import catalogData from '@/data.json'
+import { TextAnimate } from '@/components/ui/text-animate'
+import { Highlighter } from '@/components/ui/highlighter'
 
 const CATEGORY_ORDER = ['Cars', 'Phones', 'Bikes', 'Computers'] as const
 
@@ -33,8 +35,19 @@ export default function HomePage() {
         {categories.map((category) => {
           const categoryItems = grouped[category]
           return (
-            <section key={category}>
-              <h2 className="mb-4 text-xl font-semibold tracking-tight sm:text-2xl">{category}</h2>
+            <section key={category} className="space-y-4">
+              <div className="flex items-center justify-center">
+                <Highlighter action="underline" color="#FF9800">
+                  <TextAnimate
+                    animation="blurInUp"
+                    by="character"
+                    once
+                    className="text-xl font-semibold tracking-tight sm:text-2xl"
+                  >
+                    {category}
+                  </TextAnimate>
+                </Highlighter>
+              </div>
               <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
                 {categoryItems.map((item) => {
                   const globalIndex = items.indexOf(item)
