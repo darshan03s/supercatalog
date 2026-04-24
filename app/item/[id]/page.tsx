@@ -1,12 +1,9 @@
 import Image from 'next/image'
-import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { Badge } from '@/components/ui/badge'
 import { Card, CardContent } from '@/components/ui/card'
-import { Button } from '@/components/ui/button'
 import type { CatalogItem } from '@/lib/types'
 import catalogData from '@/data.json'
-import { ArrowLeft } from 'lucide-react'
 import BackButton from '@/components/back-button'
 
 interface PageProps {
@@ -31,7 +28,7 @@ export default async function ItemDetailPage({ params }: PageProps) {
 
       <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
         {/* Image section */}
-        <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xl ring-1 ring-foreground/10">
+        <div className="relative aspect-4/3 w-full overflow-hidden rounded-xl ring-1 ring-foreground/10">
           <Image
             src={item.image}
             alt={item.itemname}

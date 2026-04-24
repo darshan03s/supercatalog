@@ -13,7 +13,7 @@ export function ItemCard({ item, index }: ItemCardProps) {
   return (
     <Link href={`/item/${index}`}>
       <Card className="h-full transition-shadow hover:shadow-lg p-0">
-        <div className="relative aspect-[16/10] w-full overflow-hidden rounded-t-xl">
+        <div className="relative aspect-16/10 w-full overflow-hidden rounded-t-xl">
           <Image
             src={item.image}
             alt={item.itemname}
