@@ -4,6 +4,11 @@
 
 @custom-variant dark (&:is(.dark *));
 
+button,
+a {
+  cursor: pointer;
+}
+
 :root {
   --background: #ffffff;
   --foreground: #262626;

@@ -7,6 +7,7 @@ import { Button } from '@/components/ui/button'
 import type { CatalogItem } from '@/lib/types'
 import catalogData from '@/data.json'
 import { ArrowLeft } from 'lucide-react'
+import BackButton from '@/components/back-button'
 
 interface PageProps {
   params: Promise<{ id: string }>
@@ -26,12 +27,7 @@ export default async function ItemDetailPage({ params }: PageProps) {
   return (
     <main className="mx-auto w-full max-w-5xl px-4 py-8 sm:px-6 lg:px-8">
       {/* Back navigation */}
-      <Link href="/">
-        <Button variant="ghost" className="mb-6 gap-2 px-2">
-          <ArrowLeft className="size-4" />
-          Back to Catalog
-        </Button>
-      </Link>
+      <BackButton />
 
       <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
         {/* Image section */}
