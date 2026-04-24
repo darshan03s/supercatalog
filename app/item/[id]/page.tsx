@@ -26,16 +26,16 @@ export default async function ItemDetailPage({ params }: PageProps) {
       {/* Back navigation */}
       <BackButton />
 
-      <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
+      <div className="flex flex-col gap-8">
         {/* Image section */}
-        <div className="relative aspect-4/3 w-full overflow-hidden rounded-xl ring-1 ring-foreground/10">
+        <div className="w-full flex justify-center bg-muted rounded-md p-4">
           <Image
             src={item.image}
             alt={item.itemname}
-            fill
-            priority
-            className="object-cover"
-            sizes="(max-width: 768px) 100vw, 50vw"
+            width={800}
+            height={600}
+            className="h-auto w-auto max-h-125 object-contain"
+            sizes="(min-width: 344px) 1600px, (max-width: 768px) 1800px, 800px"
           />
         </div>
 
