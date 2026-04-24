@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { Inter, Source_Serif_4, JetBrains_Mono } from 'next/font/google'
 import './globals.css'
+import Header from '@/components/header'
 
 const fontSans = Inter({
   subsets: ['latin'],
@@ -32,7 +33,10 @@ export default function RootLayout({
       lang="en"
       className={`${fontSans.variable} ${fontSerif.variable} ${fontMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <Header />
+        {children}
+      </body>
     </html>
   )
 }
