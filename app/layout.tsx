@@ -19,8 +19,8 @@ const fontMono = JetBrains_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'Multi-category catalog',
-  description: 'Multi-category catalog'
+  title: 'SuperCatalog',
+  description: 'SuperCatalog'
 }
 
 export default function RootLayout({
