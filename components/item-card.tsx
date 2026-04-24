@@ -18,6 +18,7 @@ export function ItemCard({ item, index }: ItemCardProps) {
             src={item.image}
             alt={item.itemname}
             fill
+            priority
             className="object-cover transition-transform duration-300 hover:scale-105"
             sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
           />

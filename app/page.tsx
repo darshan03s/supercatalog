@@ -1,4 +1,5 @@
 import { ItemCard } from '@/components/item-card'
+import { StaggerGrid } from '@/components/stagger-grid'
 import type { CatalogItem } from '@/lib/types'
 import catalogData from '@/data.json'
 import { TextAnimate } from '@/components/ui/text-animate'
@@ -46,12 +47,12 @@ export default function HomePage() {
                   </TextAnimate>
                 </Highlighter>
               </div>
-              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              <StaggerGrid className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
                 {categoryItems.map((item) => {
                   const globalIndex = items.indexOf(item)
                   return <ItemCard key={globalIndex} item={item} index={globalIndex} />
                 })}
-              </div>
+              </StaggerGrid>
             </section>
           )
         })}
